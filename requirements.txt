@@ -1,0 +1,5 @@
+asyncio
+lark-oapi>=1.4.8
+python-dotenv==1.0.1
+maim_message
+pymitter
